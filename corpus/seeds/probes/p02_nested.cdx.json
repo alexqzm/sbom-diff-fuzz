@@ -1,0 +1,53 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:a60e7c4e-11cc-536c-b397-ab4dc40b5bcf",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p02_nested"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "Уязвимые компоненты вложены в components другого компонента"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "app",
+   "version": "1.0.0",
+   "bom-ref": "pkg:generic/app@1.0.0",
+   "purl": "pkg:generic/app@1.0.0",
+   "components": [
+    {
+     "type": "library",
+     "name": "requests",
+     "version": "2.19.0",
+     "bom-ref": "pkg:pypi/requests@2.19.0",
+     "purl": "pkg:pypi/requests@2.19.0"
+    },
+    {
+     "type": "library",
+     "name": "lodash",
+     "version": "4.17.15",
+     "bom-ref": "pkg:npm/lodash@4.17.15",
+     "purl": "pkg:npm/lodash@4.17.15",
+     "components": [
+      {
+       "type": "library",
+       "name": "log4j-core",
+       "version": "2.14.1",
+       "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+       "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+       "group": "org.apache.logging.log4j"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:b8e0e51f-653e-5ddd-bfc7-eb733894b637",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p27_no_name_version"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "Поля name и version пустые, есть только purl"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "",
+   "bom-ref": "a",
+   "purl": "pkg:npm/lodash@4.17.15"
+  }
+ ]
+}

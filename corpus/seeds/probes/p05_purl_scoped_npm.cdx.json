@@ -1,0 +1,34 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:f279f0c3-c033-5eb9-9d4f-222f442e3170",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p05_purl_scoped_npm"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "npm с областью видимости: %40 и @ в пространстве имён"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "traverse",
+   "version": "7.22.0",
+   "bom-ref": "a",
+   "purl": "pkg:npm/%40babel/traverse@7.22.0"
+  },
+  {
+   "type": "library",
+   "name": "traverse",
+   "version": "7.22.0",
+   "bom-ref": "b",
+   "purl": "pkg:npm/@babel/traverse@7.22.0"
+  }
+ ]
+}

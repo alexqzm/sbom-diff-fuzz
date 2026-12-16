@@ -1,0 +1,26 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:0eb16d50-f459-5a7d-959f-efd8c49c70e7",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p19_no_bomref"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "Компоненты без bom-ref"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "requests",
+   "version": "2.19.0",
+   "purl": "pkg:pypi/requests@2.19.0"
+  }
+ ]
+}

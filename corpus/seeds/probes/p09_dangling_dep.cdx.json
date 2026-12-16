@@ -1,0 +1,35 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:9c4fdfb3-3218-534b-bff6-0b328a4e4e3e",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p09_dangling_dep"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "Связь ссылается на несуществующий bom-ref"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "requests",
+   "version": "2.19.0",
+   "bom-ref": "pkg:pypi/requests@2.19.0",
+   "purl": "pkg:pypi/requests@2.19.0"
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:pypi/requests@2.19.0",
+   "dependsOn": [
+    "missing-ref"
+   ]
+  }
+ ]
+}

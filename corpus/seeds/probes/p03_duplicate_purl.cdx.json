@@ -1,0 +1,34 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:7dd13663-6ad5-51f5-88c5-c086a1fdaaaa",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p03_duplicate_purl"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "Один purl у двух компонентов с разными bom-ref"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "requests",
+   "version": "2.19.0",
+   "bom-ref": "r1",
+   "purl": "pkg:pypi/requests@2.19.0"
+  },
+  {
+   "type": "library",
+   "name": "requests",
+   "version": "2.19.0",
+   "bom-ref": "r2",
+   "purl": "pkg:pypi/requests@2.19.0"
+  }
+ ]
+}

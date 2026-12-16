@@ -1,0 +1,27 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:bdcc0e79-7f42-52bc-a3ba-9b3d3348ab71",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p25_name_mismatch"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "Поле name расходится с именем в purl"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "left-pad",
+   "version": "4.17.15",
+   "bom-ref": "a",
+   "purl": "pkg:npm/lodash@4.17.15"
+  }
+ ]
+}

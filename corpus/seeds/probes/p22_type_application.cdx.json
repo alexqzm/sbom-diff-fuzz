@@ -1,0 +1,27 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:3e128d8b-8486-5b9d-9ae0-b6ebaae8a1bd",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p22_type_application"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "Уязвимый пакет с type=application, а не library"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "application",
+   "name": "requests",
+   "version": "2.19.0",
+   "bom-ref": "pkg:pypi/requests@2.19.0",
+   "purl": "pkg:pypi/requests@2.19.0"
+  }
+ ]
+}

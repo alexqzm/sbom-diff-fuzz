@@ -1,0 +1,27 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:85332756-52f7-5b61-b4c2-c7a381ce7da9",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p06_purl_qualifiers"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "Квалификаторы в разном порядке и пустой квалификатор"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "log4j-core",
+   "version": "2.14.1",
+   "bom-ref": "a",
+   "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1?type=jar&classifier="
+  }
+ ]
+}

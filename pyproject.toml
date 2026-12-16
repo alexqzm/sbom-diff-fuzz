@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sbom-diff-fuzz"
+version = "0.1.0"
+description = "Differential and metamorphic fuzzing of SBOM consumers"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = [
+  "packageurl-python>=0.17",
+  "cyclonedx-python-lib==11.14.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+sbom-diff-fuzz = "sbomdiff.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sbomdiff*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

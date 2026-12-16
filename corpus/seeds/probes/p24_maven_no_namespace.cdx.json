@@ -1,0 +1,27 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:7b5aca0d-9ff3-542b-b032-d264d0de2b41",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p24_maven_no_namespace"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "Maven purl без groupId"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "log4j-core",
+   "version": "2.14.1",
+   "bom-ref": "a",
+   "purl": "pkg:maven/log4j-core@2.14.1"
+  }
+ ]
+}

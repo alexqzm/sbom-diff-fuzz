@@ -1,0 +1,68 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:893e9ed7-d5e5-5615-8159-d65f4418f1e4",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p01_baseline"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "Пять экосистем, по одному уязвимому пакету, плоский список и связи"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "requests",
+   "version": "2.19.0",
+   "bom-ref": "pkg:pypi/requests@2.19.0",
+   "purl": "pkg:pypi/requests@2.19.0"
+  },
+  {
+   "type": "library",
+   "name": "lodash",
+   "version": "4.17.15",
+   "bom-ref": "pkg:npm/lodash@4.17.15",
+   "purl": "pkg:npm/lodash@4.17.15"
+  },
+  {
+   "type": "library",
+   "name": "log4j-core",
+   "version": "2.14.1",
+   "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+   "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+   "group": "org.apache.logging.log4j"
+  },
+  {
+   "type": "library",
+   "name": "golang.org/x/text",
+   "version": "v0.3.5",
+   "bom-ref": "pkg:golang/golang.org/x/text@v0.3.5",
+   "purl": "pkg:golang/golang.org/x/text@v0.3.5"
+  },
+  {
+   "type": "library",
+   "name": "smallvec",
+   "version": "1.6.0",
+   "bom-ref": "pkg:cargo/smallvec@1.6.0",
+   "purl": "pkg:cargo/smallvec@1.6.0"
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:pypi/requests@2.19.0",
+   "dependsOn": [
+    "pkg:npm/lodash@4.17.15"
+   ]
+  },
+  {
+   "ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+   "dependsOn": []
+  }
+ ]
+}

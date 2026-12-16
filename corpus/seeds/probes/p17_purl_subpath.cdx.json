@@ -1,0 +1,27 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:50746591-512f-56d4-bcad-bd05eda9f383",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p17_purl_subpath"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "purl с подпутём и лишними косыми чертами"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "text",
+   "version": "v0.3.5",
+   "bom-ref": "a",
+   "purl": "pkg:golang/golang.org/x/text@v0.3.5#//unicode//"
+  }
+ ]
+}

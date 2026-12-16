@@ -1,0 +1,27 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:44445030-5a03-546e-a76d-1a8f92f9c94a",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p23_purl_version_encoded"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "Версия в purl с %-кодированием"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "text",
+   "version": "v0.3.5",
+   "bom-ref": "a",
+   "purl": "pkg:golang/golang.org/x/text@v0%2E3%2E5"
+  }
+ ]
+}

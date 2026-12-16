@@ -1,0 +1,31 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:1da7d0d2-f588-5e6b-8203-4622b907a9a4",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p14_unknown_field"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "Неизвестное поле на верхнем уровне и в компоненте"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "requests",
+   "version": "2.19.0",
+   "bom-ref": "pkg:pypi/requests@2.19.0",
+   "purl": "pkg:pypi/requests@2.19.0",
+   "x_extra": 1
+  }
+ ],
+ "x_unknown": {
+  "a": 1
+ }
+}

@@ -4,3 +4,5 @@ __pycache__/
 bin/
 runs/
 *.log
+*.egg-info/
+.pytest_cache/

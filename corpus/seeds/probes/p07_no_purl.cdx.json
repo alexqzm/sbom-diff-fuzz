@@ -1,0 +1,32 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:3f131709-2025-5023-b9ac-039704a7c5f6",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p07_no_purl"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "Компоненты без purl, только имя и версия"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "requests",
+   "version": "2.19.0",
+   "bom-ref": "a"
+  },
+  {
+   "type": "library",
+   "name": "lodash",
+   "version": "4.17.15",
+   "bom-ref": "b"
+  }
+ ]
+}

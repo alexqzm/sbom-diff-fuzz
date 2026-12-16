@@ -1,0 +1,19 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:4b1e3c26-9b75-50b2-8cd1-59afbc43018a",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p16_empty"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "Пустой список компонентов"
+   }
+  ]
+ },
+ "components": []
+}

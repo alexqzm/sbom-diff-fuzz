@@ -1,0 +1,34 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:f6a8a682-9668-5167-a81e-e27a19b313fa",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p04_purl_case"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "purl с заглавными буквами в типе и имени"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "Requests",
+   "version": "2.19.0",
+   "bom-ref": "a",
+   "purl": "pkg:PyPI/Requests@2.19.0"
+  },
+  {
+   "type": "library",
+   "name": "LODASH",
+   "version": "4.17.15",
+   "bom-ref": "b",
+   "purl": "pkg:NPM/LODASH@4.17.15"
+  }
+ ]
+}

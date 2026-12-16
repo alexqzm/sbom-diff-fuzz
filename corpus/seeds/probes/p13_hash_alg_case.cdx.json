@@ -1,0 +1,33 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:88b2a2c7-dd34-5260-bed8-95d8282f5eaa",
+ "version": 1,
+ "metadata": {
+  "properties": [
+   {
+    "name": "sbomdiff:probe",
+    "value": "p13_hash_alg_case"
+   },
+   {
+    "name": "sbomdiff:description",
+    "value": "Алгоритм хэша в нижнем регистре (не из перечисления схемы)"
+   }
+  ]
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "requests",
+   "version": "2.19.0",
+   "bom-ref": "pkg:pypi/requests@2.19.0",
+   "purl": "pkg:pypi/requests@2.19.0",
+   "hashes": [
+    {
+     "alg": "sha-256",
+     "content": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ]
+  }
+ ]
+}
